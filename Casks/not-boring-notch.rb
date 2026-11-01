@@ -1,6 +1,6 @@
 cask "not-boring-notch" do
-  version "1.3.0"
-  sha256 "f0fd1f1e2783334628f6b87a783d968384cec2e1f8bdbd389479d55a093151b5"
+  version "1.4.0"
+  sha256 "a62e8338d9232fbd7acf98cbaeb128bc9f8e3b191708beb817ab9b010b313c06"
 
   url "https://github.com/AllenReder/not-boring-notch/releases/download/v#{version}/Not-Boring-Notch-v#{version}.dmg"
   name "Not Boring Notch"
