@@ -29,6 +29,7 @@ jobs:
             exit 0
           fi
           brew tap-new --no-git tmh-test/tap
+          brew trust tmh-test/tap
           tap_dir="$(brew --repository tmh-test/tap)"
           install -m 0644 Formula/tmh.rb "$tap_dir/Formula/tmh.rb"
           brew style tmh-test/tap/tmh
