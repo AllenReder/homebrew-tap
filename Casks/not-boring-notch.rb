@@ -24,12 +24,7 @@ cask "not-boring-notch" do
 
   caveats <<~EOS
     Not Boring Notch is ad-hoc signed and not notarized, so macOS Gatekeeper
-    blocks the first launch after a normal install. Either install without the
-    quarantine flag:
-
-      brew install --cask --no-quarantine AllenReder/tap/not-boring-notch
-
-    or clear it afterwards:
+    blocks the first launch. Clear the quarantine flag once:
 
       xattr -dr com.apple.quarantine "/Applications/Not Boring Notch.app"
   EOS

@@ -11,10 +11,10 @@ brew install --cask AllenReder/tap/not-boring-notch
 ```
 
 The app is ad-hoc signed and not notarized, so macOS Gatekeeper blocks the first
-launch after a normal install. Pass `--no-quarantine` to avoid it:
+launch. Clear the quarantine flag once after installing:
 
 ```sh
-brew install --cask --no-quarantine AllenReder/tap/not-boring-notch
+xattr -dr com.apple.quarantine "/Applications/Not Boring Notch.app"
 ```
 
 ## tmh
